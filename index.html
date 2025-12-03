@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<link href="index.css" rel="stylesheet">
+</head>
+
+<body>
+
+	<header>
+		
+		<nav>
+			<h1> Diwash Thapa Magar </h1>
+			<ul>
+				<li>
+					<a> About </a>
+					<a> Project </a>
+					<a> Contact</a>
+				</li>
+			</ul>
+		</nav>
+
+		  <video class="bg-video" autoplay muted loop playsinline>
+	        <source src="bg-video.mp4" type="video/mp4">
+	    </video>
+	</header>
+
+
+		<section id="about">
+			<h1 id="title">About me</h1>
+				<p>
+					I love exploring the world and learning something new every day. Traveling inspires me to grow, discover different cultures, and broaden my perspective. Each journey teaches valuable lessons, fuels my curiosity, and motivates me to keep improving myself. I enjoy embracing new experiences and turning them into meaningful memories.
+				</p>
+		</section>
+
+		
+		<h2> Projects </h2>
+
+		<section id="project">
+			
+			<div>
+				<img src="Banking.jpg" alt="project"> 
+				<a style="font-variant-caps: small-caps;"> Barber Shop Management System</a>
+			</div>
+
+			<div>
+				
+				<img src="E-commerce.jpg" alt="project"> 
+				<a style="font-variant-caps: small-caps;"> E-commerce Websites</a>
+			</div>
+		</section>
+
+
+		<section id="tech">
+			    <h2>Technical Skills</h2>
+			    <div class="skills">
+			        <div class="skill">HTML</div>
+			        <div class="skill">CSS</div>
+			        <div class="skill">JavaScript</div>
+			        <div class="skill">PHP</div>
+			        <div class="skill">Python</div>
+			    </div>
+		</section>
+
+
+
+ 	<section id="buttom">
+
+ 		<h1 id="contact">
+			Contact me
+		</h1>
+
+		<form id="form">
+			<label>Name :</label>
+			<input type="text" placeholder="Enter your name">
+			<label>Email :</label>
+			<input type="text" id="name" placeholder="Your mail">
+			<label>Message :</label>
+			<input type="text">
+			
+			<button type="submit">Submit</button>
+			<p id="display"><p>
+		</form>
+
+	</section>
+
+
+	<script>
+		    
+        const input = document.getElementById('name')
+        const message = document.getElementById('display')
+        input.addEventListener('input',function(){
+            document.getElementById('display').innerText = input.value;
+        })
+
+        form.addEventListener('submit',function(event){
+            event.preventDefault();
+
+
+            if(input.value){
+                message.innerText = "This form was submitted"
+                message.style.color='green'
+
+            }
+            else{
+                message.innerText = "Fill the form "
+                message.style.color = 'red'
+            }
+
+        })
+
+	</script>
+
+</body>
+
+
+
+	<footer>
+		<p>&copy; 2024 Diwash Thapa Magar. All rights reserved<p>
+
+	</footer>
+
+
+
